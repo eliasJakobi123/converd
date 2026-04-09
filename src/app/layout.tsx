@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Manrope } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -26,6 +27,7 @@ export default function RootLayout({
     <html lang="en" className="h-full antialiased">
       <body className={`${manrope.variable} min-h-full flex flex-col font-sans`}>
         {children}
+        <Analytics />
       </body>
     </html>
   );
