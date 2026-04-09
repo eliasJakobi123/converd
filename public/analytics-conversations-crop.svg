@@ -1,0 +1,23 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="simpleBg" x1="140" y1="80" x2="1260" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFC"/>
+      <stop offset="1" stop-color="#F7F5F3"/>
+    </linearGradient>
+    <linearGradient id="simpleLine" x1="360" y1="700" x2="1180" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7B786F"/>
+      <stop offset="1" stop-color="#373734"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="120" y="80" width="1160" height="740" rx="34" fill="url(#simpleBg)" stroke="#ECEAE4" stroke-width="3"/>
+
+  <text x="220" y="255" fill="#6D6A63" font-family="Inter, system-ui, Arial, sans-serif" font-size="34" font-weight="600">Conversations</text>
+  <text x="220" y="410" fill="#2F2F2C" font-family="Inter, system-ui, Arial, sans-serif" font-size="132" font-weight="700">12,840</text>
+  <text x="225" y="470" fill="#2D7A46" font-family="Inter, system-ui, Arial, sans-serif" font-size="30" font-weight="600">+18% this month</text>
+
+  <path d="M230 700 C360 675 450 635 540 590 C650 533 760 560 900 470 C1010 400 1090 410 1180 340" stroke="url(#simpleLine)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="540" cy="590" r="8" fill="#373734"/>
+  <circle cx="900" cy="470" r="8" fill="#373734"/>
+  <circle cx="1180" cy="340" r="9" fill="#373734"/>
+</svg>

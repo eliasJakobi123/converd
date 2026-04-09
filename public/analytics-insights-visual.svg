@@ -1,0 +1,44 @@
+<svg width="1400" height="980" viewBox="0 0 1400 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="180" y1="120" x2="1220" y2="860" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFC"/>
+      <stop offset="1" stop-color="#F7F5F3"/>
+    </linearGradient>
+    <linearGradient id="growthLine" x1="360" y1="700" x2="1110" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#373734"/>
+      <stop offset="1" stop-color="#6A6964"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="100" y="80" width="1200" height="820" rx="36" fill="url(#cardBg)"/>
+  <rect x="100" y="80" width="1200" height="820" rx="36" stroke="#ECEAE4" stroke-width="3"/>
+
+  <rect x="170" y="140" width="510" height="250" rx="24" fill="#FFFFFC" stroke="#ECEAE4" stroke-width="2"/>
+  <text x="212" y="202" fill="#6A6964" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600">Conversations</text>
+  <text x="212" y="300" fill="#373734" font-family="Inter, Arial, sans-serif" font-size="88" font-weight="700">12,840</text>
+  <rect x="500" y="174" width="136" height="52" rx="26" fill="#F7F5F3"/>
+  <text x="540" y="208" fill="#2D7A46" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">+19%</text>
+
+  <rect x="720" y="140" width="510" height="250" rx="24" fill="#FFFFFC" stroke="#ECEAE4" stroke-width="2"/>
+  <text x="760" y="202" fill="#6A6964" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600">Qualified Leads</text>
+  <text x="760" y="300" fill="#373734" font-family="Inter, Arial, sans-serif" font-size="88" font-weight="700">3,276</text>
+  <text x="760" y="352" fill="#2D7A46" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600">up 14% this month</text>
+
+  <rect x="170" y="430" width="1060" height="390" rx="28" fill="#FFFFFC" stroke="#ECEAE4" stroke-width="2"/>
+
+  <rect x="220" y="735" width="64" height="50" rx="10" fill="#F0EEEA"/>
+  <rect x="306" y="680" width="64" height="105" rx="10" fill="#E8E5DF"/>
+  <rect x="392" y="622" width="64" height="163" rx="10" fill="#DFDBD2"/>
+  <rect x="478" y="650" width="64" height="135" rx="10" fill="#D7D2C8"/>
+  <rect x="564" y="585" width="64" height="200" rx="10" fill="#CEC8BC"/>
+  <rect x="650" y="536" width="64" height="249" rx="10" fill="#C3BCAF"/>
+
+  <path d="M250 700 C340 660 385 640 424 612 C472 575 522 600 585 540 C646 482 712 486 792 438 C860 398 940 420 1120 330" stroke="url(#growthLine)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="424" cy="612" r="9" fill="#373734"/>
+  <circle cx="585" cy="540" r="9" fill="#373734"/>
+  <circle cx="792" cy="438" r="9" fill="#373734"/>
+  <circle cx="1120" cy="330" r="10" fill="#373734"/>
+
+  <rect x="1004" y="260" width="180" height="56" rx="16" fill="#F7F5F3" stroke="#ECEAE4"/>
+  <text x="1042" y="296" fill="#2D7A46" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700">+31%</text>
+</svg>
